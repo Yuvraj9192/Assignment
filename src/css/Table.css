@@ -1,0 +1,17 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    position: sticky;
+    top: 0;
+    background: #f8fafc;
+    z-index: 1;
+}
+
+th,
+td {
+    padding: 8px;
+    border-bottom: 1px solid #e5e7eb;
+}
